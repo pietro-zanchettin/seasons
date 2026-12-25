@@ -45,14 +45,27 @@ body {
 }
 
 
+/* IMAGES */
+
+.image {
+  grid-column: span 2;
+}
+
+.image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.image img:not(:first-child) {
+  margin-top: 10px;
+}
+
+
 /* SECTIONS */
 
 .section {
   margin-bottom: 20px;
-}
-
-.past {
-  margin-top: 80px;
 }
 
 
@@ -96,16 +109,8 @@ a.black-hover:hover {
     margin-top: 65px;
   }
 
-  .empty {
-    display: none;
-  }
-
   .column {
     width: 100%;
-  }
-
-  .past {
-    margin-top: 65px;
   }
 
 }
