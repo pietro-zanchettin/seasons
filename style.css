@@ -106,6 +106,10 @@ a.black-hover:hover {
     display: none;
   }
 
+  .empty {
+    display: none;
+  }
+  
   .content {
     display: flex;
     flex-direction: column;
