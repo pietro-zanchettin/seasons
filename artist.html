@@ -65,30 +65,20 @@
 
   <!-- COLUMN 4: CONTACTS -->
 
-  <section class="column">
-
-    <div class="section">
-      Via Mazzanti 4, IT-37050 Verona<br>
-      Opening Hours: Thu–Sat 2–6 PM<br>
-      and by Appointment
-    </div>
-
-    <div class="section">
-      <a href="#">mail@seasonsgallery.it</a><br>
-      +39 3911770000
-    </div>
-
-    <div class="section">
-      <a href="#">Instagram</a><br>
-      <a href="#">Newsletter</a>
-    </div>
-
-  </section>
+<div id="contacts"></div>
 
 
 </main>
 
+<script>
 
+fetch("contacts.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("contacts").innerHTML = data;
+  });
+
+</script>
 
 
 </body></html>
