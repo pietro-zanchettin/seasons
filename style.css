@@ -95,7 +95,7 @@ a.black-hover:hover {
 @media screen and (max-width: 700px) {
 
   body {
-    padding: 5px;
+    padding: 5px 10px;
   }
 
   .header {
