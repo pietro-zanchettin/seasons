@@ -1,66 +1,111 @@
+/* GENERAL */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    font-family: "Times New Roman", Times, serif;
-    font-weight: 100;
-    color: #000;
-    font-size: 11pt;
-    background-color: #fefefe;
-    margin: 0;
-    padding: 2rem;
-    line-height: 1.6;
-	
-}
-body a:link,
-body a:visited {
-    color: #000;           /* nero per link normali e visitati */
-    text-decoration: none; /* niente sottolineatura */
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.15;
+  background: #ffffff;
+  color: #000000;
+  padding: 5px 10px 10px 20px;
 }
 
-body a:hover {
-    color: #888;           /* grigio quando ci passi sopra */
-    text-decoration: none; /* niente sottolineatura anche in hover */
+
+/* HEADER */
+
+.header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
 }
 
-body a:active {
-    color: #000;           /* opzionale: resta nero mentre clicchi */
+.header-item {
+  font-family: "Arial Rounded MT Bold", sans-serif;
+  font-size: 15px;
+  font-weight: normal;
 }
 
-header {
-    margin-bottom: 3rem;
+
+/* CONTENT */
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  margin-top: 80px;
 }
 
-h1 {
-    font-size: 11pt;
-    font-weight: normal;
+.column {
+  text-align: center;
 }
 
-h2 {
-    font-size: 11pt;
-    margin-top: 1.5rem;
+
+/* SECTIONS */
+
+.section {
+  margin-bottom: 20px;
 }
 
-.current, .past {
-    margin-bottom: 1.5rem;
+.past {
+  margin-top: 80px;
 }
 
-ul {
-    list-style: none;
-    padding: 0;
+
+/* LINKS */
+
+a {
+  color: #000000;
+  text-decoration: none;
 }
 
-ul li {
-    margin-bottom: 1rem;
+a:hover {
+  color: #7f7f7f;
 }
 
-p {
-    margin: 0;
-    padding: 0;
+a.black-hover,
+a.black-hover:hover {
+  color: #000000;
 }
 
-footer {
-    margin-top: 3rem;
-}
 
-footer a {
-    text-decoration: none;
-    color: #000;
+/* MOBILE */
+
+@media screen and (max-width: 700px) {
+
+  body {
+    padding: 5px;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .header-item:not(:first-child) {
+    display: none;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin-top: 65px;
+  }
+
+  .empty {
+    display: none;
+  }
+
+  .column {
+    width: 100%;
+  }
+
+  .past {
+    margin-top: 65px;
+  }
+
 }
