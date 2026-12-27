@@ -124,7 +124,7 @@ a.black-hover:hover {
   .content {
     display: flex;
     flex-direction: column;
-    margin-top: 0;
+    margin-top: 0px;
   }
 
   .past {
