@@ -51,10 +51,9 @@ body {
   display: block;
   width: 100%;
   height: auto;
-}
-.image img:not(:first-child) {
   margin-top: 10px;
 }
+
 /* SECTIONS */
 .section {
   margin-bottom: 0;
