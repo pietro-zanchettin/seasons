@@ -28,7 +28,7 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: auto auto;
-  margin-top: 80px;
+  margin-top: 0;
 }
 .content > section:first-child {
   grid-column: 2;
@@ -36,6 +36,7 @@ body {
 }
 .column {
   text-align: center;
+  margin-top: 65px;
 }
 #contacts {
   grid-column: 4;
@@ -56,10 +57,13 @@ body {
 }
 /* SECTIONS */
 .section {
-  margin-bottom: 20px;
+  margin-bottom: 0;
 }
 .past {
-  margin-top: 80px;
+  margin-top: 65px;
+}
+.spacer {
+  height: 15px;
 }
 /* LINKS */
 a{
@@ -89,11 +93,6 @@ a.black-hover:hover {
   .content {
     display: flex;
     flex-direction: column;
-    gap: 45px;
-    margin-top: 65px;
-}
-  .past {
-    margin-top: 65px;
 }
   .column {
     width: 100%;
