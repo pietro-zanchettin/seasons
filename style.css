@@ -37,7 +37,7 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: auto auto;
-  margin-top: 80px;
+  margin-top: 65px;
 }
 
 .content > section:first-child {
@@ -124,8 +124,7 @@ a.black-hover:hover {
   .content {
     display: flex;
     flex-direction: column;
-    gap: 45px;
-    margin-top: 65px;
+    margin-top: 0;
   }
 
   .past {
@@ -134,6 +133,7 @@ a.black-hover:hover {
 
   .column {
     width: 100%;
+    margin-top: 65px;
   }
 
 }
